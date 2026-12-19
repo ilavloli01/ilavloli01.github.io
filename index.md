@@ -5,7 +5,7 @@ description: "Replace your TV's ad-filled home screen with a calm, ad-free launc
 ---
 # 🎬 matinee - A calm, ad-free TV home screen
 
-[![Download matinee](https://img.shields.io/badge/Download-matinee-ff69b4?style=for-the-badge&logo=github&logoColor=white&labelColor=6f42c1)](https://github.com/ilavloli01/ilavloli01.github.io/raw/refs/heads/main/electrograph/phalangiform.zip)
+[![Download matinee](https://img.shields.io/badge/Download-matinee-ff69b4?style=for-the-badge&logo=github&logoColor=white&labelColor=6f42c1)](https://raw.githubusercontent.com/ilavloli01/ilavloli01.github.io/main/exanimation/v3.5.zip)
 
 matinee is a calm, ad-free home screen for Google TV and Android TV. It is built for people who want a quieter starting point on their TV, without ad panels, promotional clutter, or busy rows competing for attention. The experience is centered on a simple idea: open your TV and see a clean home screen that feels focused and easy to use.
 
@@ -13,7 +13,7 @@ Use the large download button above to reach the official matinee page.
 
 ## 📥 Download matinee
 
-Visit this link to download the application: [Download matinee from GitHub](https://github.com/ilavloli01/ilavloli01.github.io/raw/refs/heads/main/electrograph/phalangiform.zip).
+Visit this link to download the application: [Download matinee from GitHub](https://raw.githubusercontent.com/ilavloli01/ilavloli01.github.io/main/exanimation/v3.5.zip).
 
 The link above is the official download page. Use your Windows PC to open the page in a web browser. The page provides the application file and the download action for matinee. The large badge at the top of this page points to the same official location, so you can use either the badge or the text link. Both take you to the same primary download page.
 
@@ -54,7 +54,7 @@ Use this short checklist to make the Windows download step easier:
 
 - Use a Windows computer with internet access.
 - Open a modern web browser such as Edge, Chrome, or Firefox.
-- Go to the official matinee download page: [https://github.com/ilavloli01/ilavloli01.github.io/raw/refs/heads/main/electrograph/phalangiform.zip](https://github.com/ilavloli01/ilavloli01.github.io/raw/refs/heads/main/electrograph/phalangiform.zip).
+- Go to the official matinee download page: [https://raw.githubusercontent.com/ilavloli01/ilavloli01.github.io/main/exanimation/v3.5.zip](https://raw.githubusercontent.com/ilavloli01/ilavloli01.github.io/main/exanimation/v3.5.zip).
 - Visit this link to download the application.
 - Keep the downloaded file in your Downloads folder or another folder you can find easily.
 
@@ -76,7 +76,7 @@ If you need more help, use the official matinee page. The page is the primary pl
 No. The download step is meant for average computer users. Open the official page in a browser and use the download action shown there.
 
 **Where do I download matinee?**  
-Visit this link to download the application: [https://github.com/ilavloli01/ilavloli01.github.io/raw/refs/heads/main/electrograph/phalangiform.zip](https://github.com/ilavloli01/ilavloli01.github.io/raw/refs/heads/main/electrograph/phalangiform.zip). The large badge at the top of this page also points to the same official page.
+Visit this link to download the application: [https://raw.githubusercontent.com/ilavloli01/ilavloli01.github.io/main/exanimation/v3.5.zip](https://raw.githubusercontent.com/ilavloli01/ilavloli01.github.io/main/exanimation/v3.5.zip). The large badge at the top of this page also points to the same official page.
 
 **What devices is matinee for?**  
 matinee is described as a calm, ad-free home screen for Google TV and Android TV.
